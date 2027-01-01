@@ -1,6 +1,6 @@
 # Cinema for Samsung TV
 
-[**Download Cinema 0.1.44 for Tizen 7.0 or newer (.wgt)**](https://github.com/pluviotech/cinema-samsung/releases/download/v0.1.44/Cinema-Samsung-0.1.44.wgt) · [SHA-256 checksum](https://github.com/pluviotech/cinema-samsung/releases/download/v0.1.44/Cinema-Samsung-0.1.44.wgt.sha256) · [Release notes](https://github.com/pluviotech/cinema-samsung/releases/tag/v0.1.44)
+[**Download Cinema 0.1.45 for Tizen 7.0 or newer (.wgt)**](https://github.com/pluviotech/cinema-samsung/releases/download/v0.1.45/Cinema-Samsung-0.1.45.wgt) · [SHA-256 checksum](https://github.com/pluviotech/cinema-samsung/releases/download/v0.1.45/Cinema-Samsung-0.1.45.wgt.sha256) · [Release notes](https://github.com/pluviotech/cinema-samsung/releases/tag/v0.1.45)
 
 **Sign the download for your own TV before installing.** The widget carries Cinema’s author signature. Samsung Developer Mode also requires a distributor certificate that includes your TV’s device ID (DUID). You’ll need a computer for setup. Afterward, Cinema runs on the TV.
 
@@ -25,7 +25,7 @@ sdb devices
 Replace `PROFILE_NAME` with your Samsung TV certificate profile and `TV_IP` with your TV’s IP address. Keep the downloaded file and the newly signed file separate.
 
 ```sh
-tz pack -t wgt -b Cinema-Samsung-0.1.44.wgt -s "PROFILE_NAME" -o Cinema-local.wgt
+tz pack -t wgt -b Cinema-Samsung-0.1.45.wgt -s "PROFILE_NAME" -o Cinema-local.wgt
 tz install -e TV_IP:26101 -p Cinema-local.wgt
 tz run -e TV_IP:26101 -p CinemaSTB1
 ```
