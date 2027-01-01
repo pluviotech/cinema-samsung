@@ -1,10 +1,10 @@
 # Cinema for Samsung TV
 
-[**Download Cinema 0.1.46 for Tizen 7.0 or newer (.wgt)**](https://github.com/pluviotech/cinema-samsung/releases/download/v0.1.46/Cinema-Samsung-0.1.46.wgt) · [SHA-256 checksum](https://github.com/pluviotech/cinema-samsung/releases/download/v0.1.46/Cinema-Samsung-0.1.46.wgt.sha256) · [Release notes](https://github.com/pluviotech/cinema-samsung/releases/tag/v0.1.46)
+[**Download Cinema 0.1.47 for Tizen 7.0 or newer (.wgt)**](https://github.com/pluviotech/cinema-samsung/releases/download/v0.1.47/Cinema-Samsung-0.1.47.wgt) · [SHA-256 checksum](https://github.com/pluviotech/cinema-samsung/releases/download/v0.1.47/Cinema-Samsung-0.1.47.wgt.sha256) · [Release notes](https://github.com/pluviotech/cinema-samsung/releases/tag/v0.1.47)
 
 **Sign the download for your own TV before installing.** The widget carries Cinema’s author signature. Samsung Developer Mode also requires a distributor certificate that includes your TV’s device ID (DUID). You’ll need a computer for setup. Afterward, Cinema runs on the TV.
 
-Cinema plays content from your own provider. You need a Cinema account and a compatible connection. This download is for the standard Samsung TV app on Tizen 7.0 or later. It does not support the older Tizen 5.0 model group.
+Use your own provider with Cinema Free. Sign in to your Cinema Premium account for automatic setup. For help, email [support@pluvio.tech](mailto:support@pluvio.tech). This download is for the standard Samsung TV app on Tizen 7.0 or later. It does not support the older Tizen 5.0 model group.
 
 ## Prepare your TV and computer
 
@@ -25,7 +25,7 @@ sdb devices
 Replace `PROFILE_NAME` with your Samsung TV certificate profile and `TV_IP` with your TV’s IP address. Keep the downloaded file and the newly signed file separate.
 
 ```sh
-tz pack -t wgt -b Cinema-Samsung-0.1.46.wgt -s "PROFILE_NAME" -o Cinema-local.wgt
+tz pack -t wgt -b Cinema-Samsung-0.1.47.wgt -s "PROFILE_NAME" -o Cinema-local.wgt
 tz install -e TV_IP:26101 -p Cinema-local.wgt
 tz run -e TV_IP:26101 -p CinemaSTB1
 ```
