@@ -1,6 +1,6 @@
 # Cinema for Samsung TV
 
-[**Download Cinema 0.1.49 for Tizen 7.0 or newer (.wgt)**](https://github.com/pluviotech/cinema-samsung/releases/download/v0.1.49/Cinema-Samsung-0.1.49.wgt) · [SHA-256 checksum](https://github.com/pluviotech/cinema-samsung/releases/download/v0.1.49/Cinema-Samsung-0.1.49.wgt.sha256) · [Release notes](https://github.com/pluviotech/cinema-samsung/releases/tag/v0.1.49)
+[**Download Cinema 0.1.53 for Tizen 7.0 or newer (.wgt)**](https://github.com/pluviotech/cinema-samsung/releases/download/v0.1.53/Cinema-Samsung-0.1.53.wgt) · [SHA-256 checksum](https://github.com/pluviotech/cinema-samsung/releases/download/v0.1.53/Cinema-Samsung-0.1.53.wgt.sha256) · [Release notes](https://github.com/pluviotech/cinema-samsung/releases/tag/v0.1.53)
 
 **Sign the download for your own TV before installing.** The widget carries Cinema’s author signature. Samsung Developer Mode also requires a distributor certificate that includes your TV’s device ID (DUID). You’ll need a computer for setup. Afterward, Cinema runs on the TV.
 
@@ -25,7 +25,7 @@ sdb devices
 Replace `PROFILE_NAME` with your Samsung TV certificate profile and `TV_IP` with your TV’s IP address. Keep the downloaded file and the newly signed file separate.
 
 ```sh
-tz pack -t wgt -b Cinema-Samsung-0.1.49.wgt -s "PROFILE_NAME" -o Cinema-local.wgt
+tz pack -t wgt -b Cinema-Samsung-0.1.53.wgt -s "PROFILE_NAME" -o Cinema-local.wgt
 tz install -e TV_IP:26101 -p Cinema-local.wgt
 tz run -e TV_IP:26101 -p CinemaSTB1
 ```
@@ -34,8 +34,12 @@ If the CLI cannot find your profile, add `-p "FULL_PATH_TO_profiles.xml"` to the
 
 Open Cinema and follow the sign-in instructions on the TV. Approve the displayed code at [cinemastb.app/device](https://cinemastb.app/device).
 
+## Live TV groups
+
+Open **Settings → Advanced → Live**. Type part of a group name to see matching groups, then select a match to hide or show it. Clear the search to hide the list. Existing visibility choices still apply in Live TV.
+
 ## Updates
 
-Sync your library first. Reinstalling can clear local data and require signing in again. Download the new WGT, sign it with the same author profile you used last time and install the new local copy. Keep the signed local file private because its distributor certificate includes your device ID.
+Open **Settings → About** to check the installed version and build. Before updating, go to **Settings → Account → Sync now**. Reinstalling can clear local data and require signing in again. Download the new WGT, sign it with the same author profile you used last time and install the new local copy. Keep the signed local file private because its distributor certificate includes your device ID.
 
 [All Samsung releases](https://github.com/pluviotech/cinema-samsung/releases) · [Cinema](https://cinemastb.app)
